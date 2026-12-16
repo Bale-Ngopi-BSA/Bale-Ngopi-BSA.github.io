@@ -997,6 +997,91 @@
             .gallery-item.item-large { grid-column: span 1; }
             .visit-info { padding: 34px 24px; }
         }
+        /* ================= SUSTAINABILITY / HARI PANGAN SEDUNIA ================= */
+.sustainability {
+    background-color: var(--bg-ivory);
+}
+
+.sustainability-grid {
+    display: grid;
+    grid-template-columns: 0.96fr 1.04fr;
+    gap: 64px;
+    align-items: center;
+}
+
+.sustainability-visual {
+    position: relative;
+}
+
+.sustainability-frame img {
+    aspect-ratio: 3 / 4;
+    object-position: center 20%;
+}
+
+.sustainability-badge-card {
+    position: absolute;
+    bottom: 24px;
+    right: -24px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 22px;
+    border-radius: var(--radius-md);
+    background-color: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--line-hair);
+    box-shadow: var(--shadow-lamp);
+}
+
+.impact-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.impact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 20px;
+    border-radius: var(--radius-md);
+    background-color: var(--bg-pure);
+    border: 1px solid var(--line-hair);
+}
+
+.impact-item i {
+    font-size: 1.4rem;
+    color: var(--gold-lamp-dark);
+    margin-top: 2px;
+}
+
+.impact-item h3 {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.impact-item p {
+    font-size: 0.88rem;
+    font-weight: 300;
+    color: var(--ink-roast);
+}
+
+@media (max-width: 960px) {
+    .sustainability-grid {
+        grid-template-columns: 1fr;
+    }
+    .sustainability-visual {
+        max-width: 480px;
+        margin: 0 auto;
+    }
+    .sustainability-badge-card {
+        right: 16px;
+        bottom: 16px;
+    }
+}
     </style>
 </head>
 <body>
