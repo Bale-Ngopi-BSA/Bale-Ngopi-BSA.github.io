@@ -270,16 +270,17 @@
         .nav-list {
             display: flex;
             list-style: none;
-            gap: 26px;
+            gap: 24px;
         }
 
         .nav-link {
-            font-size: 0.88rem;
+            font-size: 0.86rem;
             font-weight: 400;
             letter-spacing: 0.02em;
             color: var(--ink-roast);
             position: relative;
             padding: 4px 0;
+            white-space: nowrap;
         }
 
         .nav-link::after {
@@ -304,6 +305,7 @@
         .nav-cta {
             padding: 10px 20px;
             font-size: 0.82rem;
+            white-space: nowrap;
         }
 
         .mobile-toggle {
@@ -405,7 +407,7 @@
             pointer-events: none;
         }
 
-        .floating-card, .training-badge-card, .team-caption-card {
+        .floating-card, .training-badge-card, .team-caption-card, .sustainability-badge-card {
             position: absolute;
             bottom: 24px;
             left: -24px;
@@ -420,7 +422,7 @@
             box-shadow: var(--shadow-lamp);
         }
 
-        .training-badge-card {
+        .training-badge-card, .sustainability-badge-card {
             left: auto;
             right: -24px;
         }
@@ -716,52 +718,64 @@
             aspect-ratio: 4 / 3.2;
             object-position: center 22%;
         }
-<!-- ================= HARI PANGAN SEDUNIA / SUSTAINABILITY ================= -->
-        <section class="sustainability section-padding" id="sustainability">
-            <div class="container sustainability-grid">
-                <div class="sustainability-visual fade-up">
-                    <div class="image-frame sustainability-frame">
-                        <img src="hari-pangan-sedunia.jpg.jpeg" alt="Keterlibatan Bale Ngopi BSA dalam peringatan Hari Pangan Sedunia dengan tema Dari Bumi untuk Bumi" loading="lazy">
-                        <div class="warm-lamp-overlay"></div>
-                    </div>
-                    <div class="sustainability-badge-card">
-                        <i class="ph-fill ph-leaf card-icon"></i>
-                        <div>
-                            <p class="card-label">Hari Pangan Sedunia</p>
-                            <p class="card-value">Dari Bumi untuk Bumi</p>
-                        </div>
-                    </div>
-                </div>
 
-                <div class="sustainability-content fade-up delay-1">
-                    <span class="section-eyebrow">Komunitas &amp; Keberlanjutan</span>
-                    <h2 class="section-title">Dari Bumi untuk Bumi di Hari Pangan Sedunia</h2>
-                    <p class="section-desc">
-                        Dalam momentum <strong>Hari Pangan Sedunia</strong>, <strong>Bale Ngopi BSA</strong> turut terlibat merayakan kepedulian terhadap pangan lokal, alam, dan praktik berkelanjutan bersama komunitas.
-                    </p>
-                    <p class="section-desc">
-                        Melalui sentuhan dekorasi bambu alami, ruang interaksi terbuka, serta semangat kolaborasi, kami percaya bahwa secangkir kopi yang baik juga berkaitan erat dengan bagaimana kita merawat bumi dan rantai pangan di sekitarnya.
-                    </p>
+        /* Sustainability / Hari Pangan Sedunia */
+        .sustainability {
+            background-color: var(--bg-ivory);
+        }
 
-                    <div class="impact-highlights">
-                        <div class="impact-item">
-                            <i class="ph ph-plant"></i>
-                            <div>
-                                <h3>Apresiasi Pangan &amp; Alam</h3>
-                                <p>Menghadirkan ruang hangat yang merayakan hubungan antara manusia, hasil bumi, dan keberlanjutan.</p>
-                            </div>
-                        </div>
-                        <div class="impact-item">
-                            <i class="ph ph-handshake"></i>
-                            <div>
-                                <h3>Kolaborasi Komunitas</h3>
-                                <p>Terlibat aktif dalam kegiatan kebersamaan yang menumbuhkan kesadaran pangan dan lingkungan.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        .sustainability-grid {
+            display: grid;
+            grid-template-columns: 0.96fr 1.04fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .sustainability-visual {
+            position: relative;
+        }
+
+        .sustainability-frame img {
+            aspect-ratio: 3 / 4;
+            object-position: center 20%;
+        }
+
+        .impact-highlights {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            margin-top: 24px;
+        }
+
+        .impact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 18px 20px;
+            border-radius: var(--radius-md);
+            background-color: var(--bg-pure);
+            border: 1px solid var(--line-hair);
+        }
+
+        .impact-item i {
+            font-size: 1.4rem;
+            color: var(--gold-lamp-dark);
+            margin-top: 2px;
+        }
+
+        .impact-item h3 {
+            font-family: var(--font-serif);
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .impact-item p {
+            font-size: 0.88rem;
+            font-weight: 300;
+            color: var(--ink-roast);
+        }
+
         /* Ambiance / Gallery */
         .ambiance {
             background-color: var(--bg-pure);
@@ -868,6 +882,12 @@
             text-decoration: underline;
         }
 
+        .visit-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
         .visit-visual {
             background: linear-gradient(155deg, var(--bg-sand) 0%, var(--bg-oak) 100%);
             display: flex;
@@ -930,7 +950,7 @@
         .footer-links {
             display: flex;
             flex-wrap: wrap;
-            gap: 28px;
+            gap: 24px;
             font-size: 0.88rem;
             color: var(--ink-roast);
         }
@@ -960,10 +980,15 @@
 
         /* Responsive */
         @media (max-width: 960px) {
-            .hero-grid, .about-grid, .training-grid, .team-grid, .visit-card { grid-template-columns: 1fr; }
-            .hero-visual, .training-visual, .team-visual { max-width: 500px; margin: 0 auto; }
+            .hero-grid, .about-grid, .training-grid, .team-grid, .sustainability-grid, .visit-card {
+                grid-template-columns: 1fr;
+            }
+            .hero-visual, .training-visual, .team-visual, .sustainability-visual {
+                max-width: 500px;
+                margin: 0 auto;
+            }
             .floating-card, .team-caption-card { left: 16px; bottom: 16px; }
-            .training-badge-card { right: 16px; bottom: 16px; }
+            .training-badge-card, .sustainability-badge-card { right: 16px; bottom: 16px; }
             .menu-grid { grid-template-columns: repeat(2, 1fr); }
             .gallery-grid { grid-template-columns: 1fr 1fr; }
             .gallery-item.item-large { grid-column: span 2; }
@@ -997,91 +1022,6 @@
             .gallery-item.item-large { grid-column: span 1; }
             .visit-info { padding: 34px 24px; }
         }
-        /* ================= SUSTAINABILITY / HARI PANGAN SEDUNIA ================= */
-.sustainability {
-    background-color: var(--bg-ivory);
-}
-
-.sustainability-grid {
-    display: grid;
-    grid-template-columns: 0.96fr 1.04fr;
-    gap: 64px;
-    align-items: center;
-}
-
-.sustainability-visual {
-    position: relative;
-}
-
-.sustainability-frame img {
-    aspect-ratio: 3 / 4;
-    object-position: center 20%;
-}
-
-.sustainability-badge-card {
-    position: absolute;
-    bottom: 24px;
-    right: -24px;
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 16px 22px;
-    border-radius: var(--radius-md);
-    background-color: rgba(255, 255, 255, 0.94);
-    backdrop-filter: blur(12px);
-    border: 1px solid var(--line-hair);
-    box-shadow: var(--shadow-lamp);
-}
-
-.impact-highlights {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    margin-top: 24px;
-}
-
-.impact-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-    padding: 18px 20px;
-    border-radius: var(--radius-md);
-    background-color: var(--bg-pure);
-    border: 1px solid var(--line-hair);
-}
-
-.impact-item i {
-    font-size: 1.4rem;
-    color: var(--gold-lamp-dark);
-    margin-top: 2px;
-}
-
-.impact-item h3 {
-    font-family: var(--font-serif);
-    font-size: 1.3rem;
-    font-weight: 600;
-    margin-bottom: 4px;
-}
-
-.impact-item p {
-    font-size: 0.88rem;
-    font-weight: 300;
-    color: var(--ink-roast);
-}
-
-@media (max-width: 960px) {
-    .sustainability-grid {
-        grid-template-columns: 1fr;
-    }
-    .sustainability-visual {
-        max-width: 480px;
-        margin: 0 auto;
-    }
-    .sustainability-badge-card {
-        right: 16px;
-        bottom: 16px;
-    }
-}
     </style>
 </head>
 <body>
@@ -1105,6 +1045,7 @@
                     <li><a href="#menu" class="nav-link">Menu</a></li>
                     <li><a href="#training" class="nav-link">Training &amp; Kelas</a></li>
                     <li><a href="#team" class="nav-link">Tim Kami</a></li>
+                    <li><a href="#sustainability" class="nav-link">Pangan &amp; Bumi</a></li>
                     <li><a href="#ambiance" class="nav-link">Suasana</a></li>
                     <li><a href="#visit" class="nav-link">Lokasi</a></li>
                 </ul>
@@ -1363,6 +1304,53 @@
             </div>
         </section>
 
+        <!-- ================= HARI PANGAN SEDUNIA / SUSTAINABILITY ================= -->
+        <section class="sustainability section-padding" id="sustainability">
+            <div class="container sustainability-grid">
+                <div class="sustainability-visual fade-up">
+                    <div class="image-frame sustainability-frame">
+                        <img src="hari-pangan-sedunia.jpg.jpeg" alt="Keterlibatan Bale Ngopi BSA dalam peringatan Hari Pangan Sedunia dengan tema Dari Bumi untuk Bumi" loading="lazy">
+                        <div class="warm-lamp-overlay"></div>
+                    </div>
+                    <div class="sustainability-badge-card">
+                        <i class="ph-fill ph-leaf card-icon"></i>
+                        <div>
+                            <p class="card-label">Hari Pangan Sedunia</p>
+                            <p class="card-value">Dari Bumi untuk Bumi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sustainability-content fade-up delay-1">
+                    <span class="section-eyebrow">Komunitas &amp; Keberlanjutan</span>
+                    <h2 class="section-title">Dari Bumi untuk Bumi di Hari Pangan Sedunia</h2>
+                    <p class="section-desc">
+                        Dalam momentum <strong>Hari Pangan Sedunia</strong>, <strong>Bale Ngopi BSA</strong> turut terlibat merayakan kepedulian terhadap pangan lokal, alam, dan praktik berkelanjutan bersama komunitas.
+                    </p>
+                    <p class="section-desc">
+                        Melalui sentuhan dekorasi bambu alami, ruang interaksi terbuka, serta semangat kolaborasi, kami percaya bahwa secangkir kopi yang baik juga berkaitan erat dengan bagaimana kita merawat bumi dan rantai pangan di sekitarnya.
+                    </p>
+
+                    <div class="impact-highlights">
+                        <div class="impact-item">
+                            <i class="ph ph-plant"></i>
+                            <div>
+                                <h3>Apresiasi Pangan &amp; Alam</h3>
+                                <p>Menghadirkan ruang hangat yang merayakan hubungan antara manusia, hasil bumi, dan keberlanjutan.</p>
+                            </div>
+                        </div>
+                        <div class="impact-item">
+                            <i class="ph ph-handshake"></i>
+                            <div>
+                                <h3>Kolaborasi Komunitas</h3>
+                                <p>Terlibat aktif dalam kegiatan kebersamaan yang menumbuhkan kesadaran pangan dan lingkungan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- ================= AMBIANCE / GALLERY ================= -->
         <section class="ambiance section-padding" id="ambiance">
             <div class="container">
@@ -1382,12 +1370,12 @@
                         <div class="gallery-caption">Training Sensory Dasar &amp; Kelas Kopi</div>
                     </div>
                     <div class="gallery-item">
-                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Latte art di atas meja kayu cokelat muda" loading="lazy">
-                        <div class="gallery-caption">Warm Morning Pour</div>
+                        <img src="hari-pangan-sedunia.jpg.jpeg" alt="Keterlibatan Bale Ngopi BSA di Hari Pangan Sedunia" loading="lazy">
+                        <div class="gallery-caption">Hari Pangan Sedunia</div>
                     </div>
                     <div class="gallery-item">
-                        <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=600&q=80" alt="Sudut duduk minimalis dengan lampu kuning hangat" loading="lazy">
-                        <div class="gallery-caption">Cozy Corner</div>
+                        <img src="team-bale-ngopi.jpg.jpeg" alt="Tim Bale Ngopi BSA di ruang kedai" loading="lazy">
+                        <div class="gallery-caption">Bale Ngopi’s Team</div>
                     </div>
                 </div>
             </div>
@@ -1401,7 +1389,7 @@
                         <span class="section-eyebrow">Singgah Sejenak</span>
                         <h2 class="section-title">Kunjungi Bale Ngopi BSA</h2>
                         <p class="section-desc">
-                            Kami menanti kehadiran Anda untuk menikmati kopi maupun mengikuti sesi training. Silakan hubungi atau kunjungi profil Instagram resmi kami untuk jadwal kelas terbaru.
+                            Kami menanti kehadiran Anda untuk menikmati kopi maupun mengikuti sesi training. Silakan kunjungi lokasi kami via Google Maps atau cek profil Instagram resmi kami untuk jadwal kelas terbaru.
                         </p>
 
                         <ul class="info-list">
@@ -1416,7 +1404,11 @@
                                 <i class="ph ph-map-pin"></i>
                                 <div>
                                     <strong>Lokasi</strong>
-                                    <span>Bale Ngopi BSA (Cek pin lokasi terbaru via bio Instagram resmi kami)</span>
+                                    <span>
+                                        <a href="https://maps.app.goo.gl/QYgJ6QHCEXfdFsoj8" target="_blank" rel="noopener noreferrer">
+                                            Bale Ngopi BSA di Google Maps <i class="ph ph-arrow-up-right"></i>
+                                        </a>
+                                    </span>
                                 </div>
                             </li>
                             <li>
@@ -1429,8 +1421,11 @@
                         </ul>
 
                         <div class="visit-actions">
-                            <a href="https://www.instagram.com/balengopi.bsa" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                                Buka Instagram @balengopi.bsa
+                            <a href="https://maps.app.goo.gl/QYgJ6QHCEXfdFsoj8" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                <i class="ph ph-map-pin"></i> Buka Google Maps
+                            </a>
+                            <a href="https://www.instagram.com/balengopi.bsa" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                <i class="ph ph-instagram-logo"></i> Instagram @balengopi.bsa
                             </a>
                         </div>
                     </div>
@@ -1462,6 +1457,8 @@
                 <a href="#menu">Menu</a>
                 <a href="#training">Training &amp; Kelas</a>
                 <a href="#team">Tim Kami</a>
+                <a href="#sustainability">Pangan &amp; Bumi</a>
+                <a href="#visit">Lokasi</a>
                 <a href="https://www.instagram.com/balengopi.bsa" target="_blank" rel="noopener noreferrer">Instagram</a>
             </div>
         </div>
