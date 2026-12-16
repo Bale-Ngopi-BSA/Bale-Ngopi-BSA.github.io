@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bale Ngopi BSA - Ruang ngopi minimalis modern, homey, dan pusat training & kelas pembuatan kopi.">
+    <meta name="description" content="Bale Ngopi BSA - Ruang ngopi minimalis modern, homey, dan pusat training & kelas pembuatan kopi di Jl. Moch. Ramdan No. 18.">
     <title>Bale Ngopi BSA | Minimalist Coffee Space & Training Class</title>
 
     <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
@@ -264,17 +264,17 @@
         .nav-menu {
             display: flex;
             align-items: center;
-            gap: 32px;
+            gap: 28px;
         }
 
         .nav-list {
             display: flex;
             list-style: none;
-            gap: 24px;
+            gap: 22px;
         }
 
         .nav-link {
-            font-size: 0.86rem;
+            font-size: 0.85rem;
             font-weight: 400;
             letter-spacing: 0.02em;
             color: var(--ink-roast);
@@ -303,8 +303,8 @@
         }
 
         .nav-cta {
-            padding: 10px 20px;
-            font-size: 0.82rem;
+            padding: 10px 18px;
+            font-size: 0.8rem;
             white-space: nowrap;
         }
 
@@ -504,12 +504,32 @@
         }
 
         /* Menu Section */
+        .menu-banner-note {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 10px;
+            padding: 8px 18px;
+            border-radius: var(--radius-pill);
+            background-color: var(--bg-sand);
+            border: 1px solid var(--line-hair);
+            font-size: 0.82rem;
+            color: var(--ink-roast);
+        }
+
+        .menu-banner-note strong {
+            color: var(--gold-lamp-dark);
+            font-weight: 600;
+        }
+
         .menu-tabs {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
             gap: 10px;
-            margin: 40px 0 48px;
+            margin: 36px 0 44px;
         }
 
         .tab-btn {
@@ -535,14 +555,30 @@
             box-shadow: var(--shadow-editorial);
         }
 
+        .menu-subgroup-title {
+            grid-column: 1 / -1;
+            font-family: var(--font-serif);
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: var(--ink-espresso);
+            padding-top: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--line-hair);
+            margin-top: 12px;
+        }
+
+        .menu-subgroup-title.is-hidden {
+            display: none;
+        }
+
         .menu-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 26px;
+            gap: 24px;
         }
 
         .menu-card {
-            padding: 30px;
+            padding: 28px;
             border-radius: var(--radius-md);
             background-color: var(--bg-pure);
             border: 1px solid var(--line-hair);
@@ -575,21 +611,23 @@
 
         .menu-name {
             font-family: var(--font-serif);
-            font-size: 1.45rem;
+            font-size: 1.42rem;
             font-weight: 600;
         }
 
         .menu-price {
-            font-size: 0.92rem;
+            font-size: 0.88rem;
             font-weight: 600;
             color: var(--gold-lamp-dark);
+            text-align: right;
+            white-space: nowrap;
         }
 
         .menu-desc {
-            font-size: 0.9rem;
+            font-size: 0.89rem;
             font-weight: 300;
             color: var(--ink-roast);
-            margin-bottom: 18px;
+            margin-bottom: 16px;
         }
 
         .menu-tag {
@@ -602,6 +640,17 @@
             border-radius: var(--radius-pill);
             background-color: var(--bg-sand);
             color: var(--gold-lamp-dark);
+        }
+
+        .menu-foot-note {
+            margin-top: 32px;
+            padding: 20px 24px;
+            border-radius: var(--radius-md);
+            background-color: var(--bg-sand);
+            border: 1px solid var(--line-hair);
+            font-size: 0.88rem;
+            color: var(--ink-roast);
+            text-align: center;
         }
 
         /* Training & Coffee Class */
@@ -1138,70 +1187,166 @@
             <div class="container">
                 <div class="section-header text-center fade-up">
                     <span class="section-eyebrow">Kurasi Rasa</span>
-                    <h2 class="section-title">Sajian Khas Bale Ngopi BSA</h2>
+                    <h2 class="section-title">Menu Bale Ngopi BSA</h2>
                     <p class="section-desc mx-auto">
-                        Diracik sepenuh hati menggunakan bahan baku berkualitas untuk menemani waktu santai maupun sesi belajar Anda.
+                        Sajian kopi, racikan non-kopi, biang kopi, dan biji kopi pilihan di Jl. Moch. Ramdan No. 18.
                     </p>
+                    <div class="menu-banner-note">
+                        <span>Bayar Seikhlasnya Mulai Dari</span>
+                        <strong>IDR 20.000</strong>
+                    </div>
                 </div>
 
                 <div class="menu-tabs fade-up" role="tablist">
-                    <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">Semua Sajian</button>
-                    <button class="tab-btn" data-category="signature" role="tab" aria-selected="false">Signature Coffee</button>
-                    <button class="tab-btn" data-category="non-coffee" role="tab" aria-selected="false">Non-Coffee &amp; Tea</button>
-                    <button class="tab-btn" data-category="pastry" role="tab" aria-selected="false">Teman Ngopi</button>
+                    <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">Semua Menu</button>
+                    <button class="tab-btn" data-category="signature" role="tab" aria-selected="false">Signature Kopi Jek</button>
+                    <button class="tab-btn" data-category="kopi" role="tab" aria-selected="false">Kopi</button>
+                    <button class="tab-btn" data-category="non-kopi" role="tab" aria-selected="false">Non-Kopi &amp; Biang Kopi</button>
+                    <button class="tab-btn" data-category="biji-kopi" role="tab" aria-selected="false">Biji Kopi</button>
                 </div>
 
                 <div class="menu-grid" id="menu-grid">
-                    <article class="menu-card fade-up" data-category="signature">
-                        <div class="menu-card-header">
-                            <h3 class="menu-name">Es Kopi Susu Bale</h3>
-                            <span class="menu-price">22K</span>
-                        </div>
-                        <p class="menu-desc">Signature espresso blend berpadu dengan susu segar creamy dan gula aren organik pilihan.</p>
-                        <span class="menu-tag">Best Seller</span>
-                    </article>
+                    <!-- SIGNATURE: KOPI JEK -->
+                    <h3 class="menu-subgroup-title fade-up" data-group="signature">Signature Coffee — Kopi Jek (23K)</h3>
 
                     <article class="menu-card fade-up" data-category="signature">
                         <div class="menu-card-header">
-                            <h3 class="menu-name">BSA Creamy Latte</h3>
-                            <span class="menu-price">25K</span>
+                            <h3 class="menu-name">Cinnamon Coffee</h3>
+                            <span class="menu-price">23K</span>
                         </div>
-                        <p class="menu-desc">Tekstur velvety milk dengan sentuhan karamel lembut dan aroma kopi sangrai medium.</p>
-                        <span class="menu-tag">House Special</span>
+                        <p class="menu-desc">Aroma kayu manis yang hangat berpadu dengan kopi. Lebih praktis, mudah dibawa, dan masuk tas.</p>
+                        <span class="menu-tag">Signature • Kopi Jek</span>
                     </article>
 
                     <article class="menu-card fade-up" data-category="signature">
                         <div class="menu-card-header">
-                            <h3 class="menu-name">Japanese V60 Pour Over</h3>
-                            <span class="menu-price">26K</span>
+                            <h3 class="menu-name">Butterscotch Coffee</h3>
+                            <span class="menu-price">23K</span>
                         </div>
-                        <p class="menu-desc">Seduhan manual biji Arabika Nusantara pilihan dengan karakter floral dan fruity yang bersih.</p>
+                        <p class="menu-desc">Manis karamel butterscotch yang creamy dan nikmat dalam kemasan praktis dibawa ke mana saja.</p>
+                        <span class="menu-tag">Best Seller • Kopi Jek</span>
                     </article>
 
-                    <article class="menu-card fade-up" data-category="non-coffee">
+                    <article class="menu-card fade-up" data-category="signature">
                         <div class="menu-card-header">
-                            <h3 class="menu-name">Artisan Matcha Latte</h3>
-                            <span class="menu-price">26K</span>
+                            <h3 class="menu-name">Rhum Coffee</h3>
+                            <span class="menu-price">23K</span>
                         </div>
-                        <p class="menu-desc">Pure ceremonial-grade matcha berpadu susu hangat atau dingin yang lembut dan menenangkan.</p>
+                        <p class="menu-desc">Rasa khas rhum yang lembut berpadu dengan kopi premium. Praktis, mudah dibawa, dan masuk tas.</p>
+                        <span class="menu-tag">Signature • Kopi Jek</span>
                     </article>
 
-                    <article class="menu-card fade-up" data-category="non-coffee">
+                    <!-- KOPI -->
+                    <h3 class="menu-subgroup-title fade-up" data-group="kopi">Kopi (Mulai dari IDR 20.000)</h3>
+
+                    <article class="menu-card fade-up" data-category="kopi">
                         <div class="menu-card-header">
-                            <h3 class="menu-name">Warm Honey Chamomile</h3>
-                            <span class="menu-price">22K</span>
+                            <h3 class="menu-name">Americano</h3>
+                            <span class="menu-price">Panas / Dingin</span>
                         </div>
-                        <p class="menu-desc">Seduhan bunga chamomile alami dengan madu hutan murni untuk relaksasi sore hari.</p>
+                        <p class="menu-desc">Espresso dengan tambahan air yang bersih, tersedia panas maupun dingin.</p>
+                        <span class="menu-tag">Kopi</span>
                     </article>
 
-                    <article class="menu-card fade-up" data-category="pastry">
+                    <article class="menu-card fade-up" data-category="kopi">
                         <div class="menu-card-header">
-                            <h3 class="menu-name">Butter Croissant &amp; Kaya Toast</h3>
-                            <span class="menu-price">24K</span>
+                            <h3 class="menu-name">Manual Brew</h3>
+                            <span class="menu-price">Panas / Dingin</span>
                         </div>
-                        <p class="menu-desc">Pastry renyah hangat panggang harian, disajikan bersama selai srikaya pandan rumahan.</p>
-                        <span class="menu-tag">Fresh Baked</span>
+                        <p class="menu-desc">Pilihan seduh V60, Japanese, dan Tubruk, tersedia panas atau dingin.</p>
+                        <span class="menu-tag">V60 • Japanese • Tubruk</span>
                     </article>
+
+                    <article class="menu-card fade-up" data-category="kopi">
+                        <div class="menu-card-header">
+                            <h3 class="menu-name">Espresso</h3>
+                            <span class="menu-price">Panas</span>
+                        </div>
+                        <p class="menu-desc">Ekstraksi kopi pekat hangat sebagai dasar berbagai minuman kopi.</p>
+                        <span class="menu-tag">Kopi</span>
+                    </article>
+
+                    <article class="menu-card fade-up" data-category="kopi">
+                        <div class="menu-card-header">
+                            <h3 class="menu-name">Brown Sugar Latte</h3>
+                            <span class="menu-price">Panas / Dingin</span>
+                        </div>
+                        <p class="menu-desc">Perpaduan kopi dan susu dengan sentuhan manis gula merah, panas atau dingin.</p>
+                        <span class="menu-tag">Kopi</span>
+                    </article>
+
+                    <article class="menu-card fade-up" data-category="kopi">
+                        <div class="menu-card-header">
+                            <h3 class="menu-name">Latte / Cappuccino</h3>
+                            <span class="menu-price">Panas / Dingin</span>
+                        </div>
+                        <p class="menu-desc">Keseimbangan kopi dan susu dengan tekstur lembut, tersedia panas maupun dingin.</p>
+                        <span class="menu-tag">Kopi</span>
+                    </article>
+
+                    <article class="menu-card fade-up" data-category="kopi">
+                        <div class="menu-card-header">
+                            <h3 class="menu-name">Affogato</h3>
+                            <span class="menu-price">Espresso + Es Krim</span>
+                        </div>
+                        <p class="menu-desc">Espresso hangat dengan pilihan es krim Vanilla atau Coklat.</p>
+                        <span class="menu-tag">Vanilla / Coklat</span>
+                    </article>
+
+                    <!-- NON-KOPI & BIANG KOPI -->
+                    <h3 class="menu-subgroup-title fade-up" data-group="non-kopi">Non-Kopi &amp; Biang Kopi</h3>
+
+                    <article class="menu-card fade-up" data-category="non-kopi">
+                        <div class="menu-card-header">
+                            <h3 class="menu-name">Probiotic Juice</h3>
+                            <span class="menu-price">Dingin</span>
+                        </div>
+                        <p class="menu-desc">Varian Mulberry, Pineapple, Pomegranate, Passion Fruit, dan Beat Lemon. Tanyakan ketersediaannya kepada barista.</p>
+                        <span class="menu-tag">Tanyakan Barista</span>
+                    </article>
+
+                    <article class="menu-card fade-up" data-category="non-kopi">
+                        <div class="menu-card-header">
+                            <h3 class="menu-name">Gamboeng Tea</h3>
+                            <span class="menu-price">35K</span>
+                        </div>
+                        <p class="menu-desc">Tersedia Panas atau Dingin, disajikan dalam 2 gelas.</p>
+                        <span class="menu-tag">Disajikan 2 Gelas</span>
+                    </article>
+
+                    <article class="menu-card fade-up" data-category="non-kopi">
+                        <div class="menu-card-header">
+                            <h3 class="menu-name">Biang Kopi — Espresso</h3>
+                            <span class="menu-price">100K / 1 Liter</span>
+                        </div>
+                        <p class="menu-desc">Biang kopi espresso ukuran 1 liter.</p>
+                        <span class="menu-tag">1 Liter</span>
+                    </article>
+
+                    <!-- BIJI KOPI -->
+                    <h3 class="menu-subgroup-title fade-up" data-group="biji-kopi">Biji Kopi (Specialty &amp; Houseblend)</h3>
+
+                    <article class="menu-card fade-up" data-category="biji-kopi">
+                        <div class="menu-card-header">
+                            <h3 class="menu-name">Biji Kopi Specialty</h3>
+                            <span class="menu-price">IDR 85K – 220K</span>
+                        </div>
+                        <p class="menu-desc">100g: IDR 85.000 • 250g: IDR 130.000 • 500g: IDR 220.000.</p>
+                        <span class="menu-tag">100g / 250g / 500g</span>
+                    </article>
+
+                    <article class="menu-card fade-up" data-category="biji-kopi">
+                        <div class="menu-card-header">
+                            <h3 class="menu-name">Biji Kopi Houseblend</h3>
+                            <span class="menu-price">IDR 80K – 220K</span>
+                        </div>
+                        <p class="menu-desc">250g: IDR 80.000 • 500g: IDR 120.000 • 1000g: IDR 220.000.</p>
+                        <span class="menu-tag">250g / 500g / 1000g</span>
+                    </article>
+                </div>
+
+                <div class="menu-foot-note fade-up">
+                    Tersedia layanan / fasilitas <strong>penggilingan kopi</strong> untuk setiap pembelian biji kopi di Bale Ngopi.
                 </div>
             </div>
         </section>
@@ -1405,8 +1550,9 @@
                                 <div>
                                     <strong>Lokasi</strong>
                                     <span>
+                                        Jl. Moch. Ramdan No. 18 —
                                         <a href="https://maps.app.goo.gl/QYgJ6QHCEXfdFsoj8" target="_blank" rel="noopener noreferrer">
-                                            Bale Ngopi BSA di Google Maps <i class="ph ph-arrow-up-right"></i>
+                                            Lihat di Google Maps <i class="ph ph-arrow-up-right"></i>
                                         </a>
                                     </span>
                                 </div>
@@ -1513,6 +1659,8 @@
 
             const tabButtons = document.querySelectorAll('.tab-btn');
             const menuCards = document.querySelectorAll('.menu-card');
+            const menuGroups = document.querySelectorAll('.menu-subgroup-title');
+
             tabButtons.forEach((btn) => {
                 btn.addEventListener('click', () => {
                     const selectedCategory = btn.getAttribute('data-category');
@@ -1522,11 +1670,19 @@
                     });
                     btn.classList.add('active');
                     btn.setAttribute('aria-selected', 'true');
+
                     menuCards.forEach((card) => {
                         const cardCategory = card.getAttribute('data-category');
                         const shouldShow = selectedCategory === 'all' || cardCategory === selectedCategory;
                         card.classList.toggle('is-hidden', !shouldShow);
                         if (shouldShow) card.classList.add('is-visible');
+                    });
+
+                    menuGroups.forEach((group) => {
+                        const groupName = group.getAttribute('data-group');
+                        const shouldShowGroup = selectedCategory === 'all' || groupName === selectedCategory;
+                        group.classList.toggle('is-hidden', !shouldShowGroup);
+                        if (shouldShowGroup) group.classList.add('is-visible');
                     });
                 });
             });
