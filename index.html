@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Bale Ngopi BSA - Ruang ngopi minimalis modern, homey, dan pusat training & kelas pembuatan kopi.">
     <title>Bale Ngopi BSA | Minimalist Coffee Space & Training Class</title>
-    
+
     <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-    
+
     <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    
+
     <style>
         /* =========================================================
            BALE NGOPI BSA — Luxury Minimalist & Warm Homey Design
@@ -405,7 +405,7 @@
             pointer-events: none;
         }
 
-        .floating-card, .training-badge-card {
+        .floating-card, .training-badge-card, .team-caption-card {
             position: absolute;
             bottom: 24px;
             left: -24px;
@@ -423,6 +423,11 @@
         .training-badge-card {
             left: auto;
             right: -24px;
+        }
+
+        .team-caption-card {
+            bottom: 20px;
+            left: -20px;
         }
 
         .card-icon {
@@ -658,47 +663,60 @@
             font-weight: 300;
             color: var(--ink-roast);
         }
-<!-- ================= MEET OUR TEAM ================= -->
-        <section class="team section-padding" id="team">
-            <div class="container team-grid">
-                <div class="team-content fade-up">
-                    <span class="section-eyebrow">Orang-Orang di Balik Ruang</span>
-                    <h2 class="section-title">Meet Bale Ngopi’s Team</h2>
-                    <p class="section-desc">
-                        Setiap cangkir yang tersaji dan setiap sesi belajar yang berlangsung di <strong>Bale Ngopi BSA</strong> lahir dari kebersamaan tim yang hangat, detail, dan penuh semangat berbagi cerita.
-                    </p>
-                    <p class="section-desc">
-                        Dari racikan kopi harian, pendampingan kelas seduh &amp; sensory, hingga sambutan ramah di meja bar—kami hadir agar Anda selalu merasa disambut seperti di rumah.
-                    </p>
 
-                    <div class="team-highlights">
-                        <div class="team-stat">
-                            <span class="stat-label">Tagline Ruang</span>
-                            <strong class="stat-value">Secangkir Cerita, Berjuta Makna</strong>
-                        </div>
-                        <div class="team-stat">
-                            <span class="stat-label">Jam Buka</span>
-                            <strong class="stat-value">08.00 – 21.00 WIB</strong>
-                        </div>
-                    </div>
-                </div>
+        /* Meet Our Team */
+        .team {
+            background-color: var(--bg-sand);
+            border-top: 1px solid var(--line-hair);
+            border-bottom: 1px solid var(--line-hair);
+        }
 
-                <div class="team-visual fade-up delay-1">
-                    <div class="image-frame team-frame">
-                        <!-- Ganti src jika nama file hasil upload Anda berbeda -->
-                        <img src=<img src="team-bale-ngopi.jpg.jpeg" alt="Meet Bale Ngopi's Team di ruang Bale Ngopi BSA" loading="lazy"> alt="Meet Bale Ngopi's Team di ruang Bale Ngopi BSA" loading="lazy">
-                        <div class="warm-lamp-overlay"></div>
-                    </div>
-                    <div class="team-caption-card">
-                        <i class="ph-fill ph-users-three card-icon"></i>
-                        <div>
-                            <p class="card-label">Bale Ngopi Crew</p>
-                            <p class="card-value">Warm &amp; Passionate Coffee Team</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        .team-grid {
+            display: grid;
+            grid-template-columns: 0.95fr 1.05fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .team-highlights {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 28px;
+        }
+
+        .team-stat {
+            padding: 20px 22px;
+            border-radius: var(--radius-md);
+            background-color: var(--bg-pure);
+            border: 1px solid var(--line-hair);
+        }
+
+        .stat-label {
+            display: block;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--ink-latte);
+            margin-bottom: 6px;
+        }
+
+        .stat-value {
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--ink-espresso);
+        }
+
+        .team-visual {
+            position: relative;
+        }
+
+        .team-frame img {
+            aspect-ratio: 4 / 3.2;
+            object-position: center 22%;
+        }
+
         /* Ambiance / Gallery */
         .ambiance {
             background-color: var(--bg-pure);
@@ -897,9 +915,9 @@
 
         /* Responsive */
         @media (max-width: 960px) {
-            .hero-grid, .about-grid, .training-grid, .visit-card { grid-template-columns: 1fr; }
-            .hero-visual, .training-visual { max-width: 500px; margin: 0 auto; }
-            .floating-card { left: 16px; bottom: 16px; }
+            .hero-grid, .about-grid, .training-grid, .team-grid, .visit-card { grid-template-columns: 1fr; }
+            .hero-visual, .training-visual, .team-visual { max-width: 500px; margin: 0 auto; }
+            .floating-card, .team-caption-card { left: 16px; bottom: 16px; }
             .training-badge-card { right: 16px; bottom: 16px; }
             .menu-grid { grid-template-columns: repeat(2, 1fr); }
             .gallery-grid { grid-template-columns: 1fr 1fr; }
@@ -930,7 +948,7 @@
             }
             .nav-menu.open { opacity: 1; pointer-events: auto; transform: translateY(0); }
             .nav-list { flex-direction: column; gap: 14px; }
-            .pillars-grid, .menu-grid, .gallery-grid { grid-template-columns: 1fr; }
+            .pillars-grid, .team-highlights, .menu-grid, .gallery-grid { grid-template-columns: 1fr; }
             .gallery-item.item-large { grid-column: span 1; }
             .visit-info { padding: 34px 24px; }
         }
@@ -955,7 +973,8 @@
                     <li><a href="#home" class="nav-link active">Beranda</a></li>
                     <li><a href="#about" class="nav-link">Tentang</a></li>
                     <li><a href="#menu" class="nav-link">Menu</a></li>
-                    <li><a href="#training" class="nav-link">Training & Kelas</a></li>
+                    <li><a href="#training" class="nav-link">Training &amp; Kelas</a></li>
+                    <li><a href="#team" class="nav-link">Tim Kami</a></li>
                     <li><a href="#ambiance" class="nav-link">Suasana</a></li>
                     <li><a href="#visit" class="nav-link">Lokasi</a></li>
                 </ul>
@@ -976,13 +995,13 @@
             <div class="container hero-grid">
                 <div class="hero-content fade-up">
                     <div class="badge-pill">
-                        <span class="warm-dot"></span> Coffee Space & Brewing Class
+                        <span class="warm-dot"></span> Coffee Space &amp; Brewing Class
                     </div>
                     <h1 class="hero-title">
                         Kehangatan Rumah dalam Setiap <span class="text-accent">Seduhan</span>.
                     </h1>
                     <p class="hero-subtitle">
-                        Lebih dari sekadar kedai kopi—Bale Ngopi BSA memadukan ruang singgah minimalis bercahaya hangat dengan kelas training & pembuatan kopi untuk siapa saja yang ingin mengenal kopi lebih dalam.
+                        Lebih dari sekadar kedai kopi—Bale Ngopi BSA memadukan ruang singgah minimalis bercahaya hangat dengan kelas training &amp; pembuatan kopi untuk siapa saja yang ingin mengenal kopi lebih dalam.
                     </p>
                     <div class="hero-actions">
                         <a href="#menu" class="btn btn-primary">Lihat Menu Pilihan</a>
@@ -1000,8 +1019,8 @@
                     <div class="floating-card">
                         <i class="ph-fill ph-lamp-pendant card-icon"></i>
                         <div>
-                            <p class="card-label">Atmosfer & Ruang Belajar</p>
-                            <p class="card-value">Warm Minimalist & Training</p>
+                            <p class="card-label">Atmosfer &amp; Ruang Belajar</p>
+                            <p class="card-value">Warm Minimalist &amp; Training</p>
                         </div>
                     </div>
                 </div>
@@ -1030,12 +1049,12 @@
                     <div class="pillars-grid">
                         <div class="pillar-item">
                             <i class="ph ph-coffee"></i>
-                            <h3>Sajian & Racikan Kopi</h3>
+                            <h3>Sajian &amp; Racikan Kopi</h3>
                             <p>Espresso bar, manual brew, dan minuman pilihan dengan karakter seimbang.</p>
                         </div>
                         <div class="pillar-item">
                             <i class="ph ph-chalkboard-teacher"></i>
-                            <h3>Training & Kelas Kopi</h3>
+                            <h3>Training &amp; Kelas Kopi</h3>
                             <p>Sesi belajar terarah untuk memahami sensorik, karakter rasa, dan teknik seduh.</p>
                         </div>
                     </div>
@@ -1057,7 +1076,7 @@
                 <div class="menu-tabs fade-up" role="tablist">
                     <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">Semua Sajian</button>
                     <button class="tab-btn" data-category="signature" role="tab" aria-selected="false">Signature Coffee</button>
-                    <button class="tab-btn" data-category="non-coffee" role="tab" aria-selected="false">Non-Coffee & Tea</button>
+                    <button class="tab-btn" data-category="non-coffee" role="tab" aria-selected="false">Non-Coffee &amp; Tea</button>
                     <button class="tab-btn" data-category="pastry" role="tab" aria-selected="false">Teman Ngopi</button>
                 </div>
 
@@ -1106,7 +1125,7 @@
 
                     <article class="menu-card fade-up" data-category="pastry">
                         <div class="menu-card-header">
-                            <h3 class="menu-name">Butter Croissant & Kaya Toast</h3>
+                            <h3 class="menu-name">Butter Croissant &amp; Kaya Toast</h3>
                             <span class="menu-price">24K</span>
                         </div>
                         <p class="menu-desc">Pastry renyah hangat panggang harian, disajikan bersama selai srikaya pandan rumahan.</p>
@@ -1128,14 +1147,14 @@
                         <i class="ph-fill ph-graduation-cap card-icon"></i>
                         <div>
                             <p class="card-label">Program Edukasi</p>
-                            <p class="card-value">Sensory Dasar & Brewing</p>
+                            <p class="card-value">Sensory Dasar &amp; Brewing</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="training-content fade-up delay-1">
-                    <span class="section-eyebrow">Training & Kelas Pembuatan Kopi</span>
-                    <h2 class="section-title">Belajar Mengenal & Meracik Kopi dari Dasar</h2>
+                    <span class="section-eyebrow">Training &amp; Kelas Pembuatan Kopi</span>
+                    <h2 class="section-title">Belajar Mengenal &amp; Meracik Kopi dari Dasar</h2>
                     <p class="section-desc">
                         Bale Ngopi BSA membuka ruang pembelajaran praktis bagi pemula, pencinta kopi rumahan, hingga calon barista. Peserta diajak memahami rasa, aroma, dan karakter kopi secara langsung dalam suasana kelas yang interaktif.
                     </p>
@@ -1151,14 +1170,14 @@
                         <div class="class-item">
                             <i class="ph ph-drop"></i>
                             <div>
-                                <h3>Kelas Pembuatan & Penyeduhan Kopi</h3>
+                                <h3>Kelas Pembuatan &amp; Penyeduhan Kopi</h3>
                                 <p>Panduan praktik menyeduh kopi dan memahami teknik dasar peracikan minuman kopi.</p>
                             </div>
                         </div>
                         <div class="class-item">
                             <i class="ph ph-users-three"></i>
                             <div>
-                                <h3>Sesi Diskusi & Komunitas</h3>
+                                <h3>Sesi Diskusi &amp; Komunitas</h3>
                                 <p>Ruang berbagi pengalaman seputar kopi dan inisiatif kreatif di Bale Ngopi BSA.</p>
                             </div>
                         </div>
@@ -1166,8 +1185,49 @@
 
                     <div class="hero-actions">
                         <a href="https://www.instagram.com/balengopi.bsa" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                            Info & Daftar Kelas via Instagram
+                            Info &amp; Daftar Kelas via Instagram
                         </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= MEET OUR TEAM ================= -->
+        <section class="team section-padding" id="team">
+            <div class="container team-grid">
+                <div class="team-content fade-up">
+                    <span class="section-eyebrow">Orang-Orang di Balik Ruang</span>
+                    <h2 class="section-title">Meet Bale Ngopi’s Team</h2>
+                    <p class="section-desc">
+                        Setiap cangkir yang tersaji dan setiap sesi belajar yang berlangsung di <strong>Bale Ngopi BSA</strong> lahir dari kebersamaan tim yang hangat, detail, dan penuh semangat berbagi cerita.
+                    </p>
+                    <p class="section-desc">
+                        Dari racikan kopi harian, pendampingan kelas seduh &amp; sensory, hingga sambutan ramah di meja bar—kami hadir agar Anda selalu merasa disambut seperti di rumah.
+                    </p>
+
+                    <div class="team-highlights">
+                        <div class="team-stat">
+                            <span class="stat-label">Tagline Ruang</span>
+                            <strong class="stat-value">Secangkir Cerita, Berjuta Makna</strong>
+                        </div>
+                        <div class="team-stat">
+                            <span class="stat-label">Jam Buka</span>
+                            <strong class="stat-value">08.00 – 21.00 WIB</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-visual fade-up delay-1">
+                    <div class="image-frame team-frame">
+                        <img src="team-bale-ngopi.jpg.jpeg" alt="Meet Bale Ngopi's Team di ruang Bale Ngopi BSA" loading="lazy">
+                        <div class="warm-lamp-overlay"></div>
+                    </div>
+                    <div class="team-caption-card">
+                        <i class="ph-fill ph-users-three card-icon"></i>
+                        <div>
+                            <p class="card-label">Bale Ngopi Crew</p>
+                            <p class="card-value">Warm &amp; Passionate Coffee Team</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1178,8 +1238,8 @@
             <div class="container">
                 <div class="ambiance-header fade-up">
                     <div>
-                        <span class="section-eyebrow">Galeri & Sudut Ruang</span>
-                        <h2 class="section-title">Nuansa Putih, Kayu & Cahaya Hangat</h2>
+                        <span class="section-eyebrow">Galeri &amp; Sudut Ruang</span>
+                        <h2 class="section-title">Nuansa Putih, Kayu &amp; Cahaya Hangat</h2>
                     </div>
                     <a href="https://www.instagram.com/balengopi.bsa" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
                         Lihat Galeri Instagram <i class="ph ph-arrow-up-right"></i>
@@ -1189,7 +1249,7 @@
                 <div class="gallery-grid fade-up">
                     <div class="gallery-item item-large">
                         <img src="assetstraining-sensory.jpg.jpeg" alt="Kelas training sensory dasar di Bale Ngopi BSA" loading="lazy">
-                        <div class="gallery-caption">Training Sensory Dasar & Kelas Kopi</div>
+                        <div class="gallery-caption">Training Sensory Dasar &amp; Kelas Kopi</div>
                     </div>
                     <div class="gallery-item">
                         <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Latte art di atas meja kayu cokelat muda" loading="lazy">
@@ -1219,7 +1279,7 @@
                                 <i class="ph ph-clock"></i>
                                 <div>
                                     <strong>Jam Operasional</strong>
-                                    <span>Setiap Hari: 08.00 – 22.00 WIB</span>
+                                    <span>Setiap Hari: 08.00 – 21.00 WIB</span>
                                 </div>
                             </li>
                             <li>
@@ -1264,13 +1324,14 @@
         <div class="container footer-content">
             <div class="footer-brand">
                 <span class="brand-title">Bale Ngopi BSA</span>
-                <p>Minimalist Coffee Space, Warm Ambience & Brewing Class.</p>
+                <p>Minimalist Coffee Space, Warm Ambience &amp; Brewing Class.</p>
             </div>
             <div class="footer-links">
                 <a href="#home">Beranda</a>
                 <a href="#about">Tentang</a>
                 <a href="#menu">Menu</a>
-                <a href="#training">Training & Kelas</a>
+                <a href="#training">Training &amp; Kelas</a>
+                <a href="#team">Tim Kami</a>
                 <a href="https://www.instagram.com/balengopi.bsa" target="_blank" rel="noopener noreferrer">Instagram</a>
             </div>
         </div>
